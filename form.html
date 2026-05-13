@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+        <div>
+            <input type="username" placeholder="Мілан" id="text">
+            <label for="">Ім'я</label>
+        </div>
+        <div>
+            <input type="email" placeholder="info@gmail.com" id="email">
+            <label for="">Пошта</label>
+        </div>
+        <div>
+            <input required autofocus type="tel" placeholder="+380 98 975 9834" id="tel">
+            <label for="">Телефон</label>
+        </div>
+        <div>
+            <input type="password" placeholder="12345" id="pass">
+            <label for="">Пароль</label>
+        </div>
+        <div>
+            <input type="number" value="0" min="10" max="67">
+            <label for=""></label>
+        </div>
+        <div>
+            <h3>Оеріть клас</h3>
+            <ul>
+                <li>
+                    <input name="class" type="radio">
+                    <label for="">9</label>
+                </li>
+                <li>
+                    <input name="class" type="radio">
+                    <label for="">10</label>
+                </li>
+                <li>
+                    <input name="class" type="radio">
+                    <label for="">11</label>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h3>Оберіть марку машини</h3>
+            <label for="">
+                <input name="mark" type="checkbox">
+                BMW
+            </label>
+            <label for="">
+                <input name="mark" type="checkbox">
+                MERCEDES
+            </label>
+            <label for="">
+                <input name="mark" type="checkbox">
+                AUDI
+            </label>
+        </div>
+        <div>
+            <label for="">Оберіть дату доставки</label>
+            <input min="2026-05-01T00:00" max="2026-06-01T00:00" type="datetime-local">
+        </div>
+        <div>
+            <h3>Оберіть адресу для доставки</h3>
+            <input required placeholder="Пушкіна 46"  type="adress">
+            <label for=""></label>
+        </div>
+        <div>
+            <label>
+                Оберіть кількість
+                <input type="range" name="interest_rate" value="50" min="0" max="100" step="20" />
+            </label>
+            <p>Кількість</p>
+        </div>
+        <button type="submit">Відправити форму</button>
+    </form>
+</body>
+
+</html>
